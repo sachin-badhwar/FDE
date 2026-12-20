@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "fastapi[all]>=0.168.3",
     "langchain>=1.6.0",
     "langchain-community>=0.4.2",
     "langchain-google-genai>=4.6.0",

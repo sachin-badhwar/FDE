@@ -12,7 +12,13 @@ dependencies = [
     "langchain-groq>=1.2.1",
     "langchain-openai>=1.8.9",
     "python-dotenv>=1.2.4",
+    "pytest",
 ]
 
 [tool.uv]
 package = false
+[tool.pytest.ini_options]
+pythonpath = ["fastapi"]
+
+[tool.pyrefly]
+search-path = ["fastapi"]

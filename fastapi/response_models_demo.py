@@ -3,7 +3,7 @@ from enum import Enum
 # Standard library: lets us attach Pydantic/FastAPI metadata to Python type hints
 from typing import Annotated
 
-# FastAPI imports:
+# FastAPI imports:s
 # - FastAPI: creates the web application
 # - HTTPException: raises HTTP errors like 404 Not Found
 # - Response: lets us return headers/empty bodies (e.g., 204 No Content)
